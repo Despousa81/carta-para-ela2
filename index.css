@@ -1,0 +1,221 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f1eb;
+  color: #3b2f2f;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Intro */
+#intro {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+#intro h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+}
+
+#intro button {
+  padding: 12px 30px;
+  border: 1px solid #3b2f2f;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Carta */
+.papel {
+  background: #fffaf3;
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 50px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.papel h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+}
+
+.papel p {
+  margin: 30px 0;
+  line-height: 2;
+  font-size: 1.1rem;
+}
+
+.assinatura {
+  display: block;
+  margin-top: 40px;
+  font-family: 'Great Vibes', cursive;
+  font-size: 2rem;
+}
+
+/* Álbum */
+.album {
+  margin: 80px 0;
+}
+
+.fotos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.foto {
+  background: white;
+  padding: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.foto img {
+  width: 220px;
+  height: 300px;
+  object-fit: cover;
+}
+
+.foto span {
+  display: block;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* Timeline */
+.timeline {
+  margin: 80px auto;
+  max-width: 600px;
+}
+
+.timeline ul {
+  list-style: none;
+}
+
+.timeline li {
+  margin: 15px 0;
+}
+
+/* Promessas */
+.promessas {
+  margin: 80px 0;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cards div {
+  background: white;
+  padding: 20px 30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Final */
+.final {
+  margin: 100px 20px;
+  font-size: 1.3rem;
+}
+
+/* Fundo com textura leve de papel */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f1eb;
+  background-image: 
+    radial-gradient(rgba(0,0,0,0.025) 1px, transparent 1px);
+  background-size: 3px 3px;
+  color: #3b2f2f;
+  text-align: center;
+}
+
+/* Intro com fade-in lento */
+#intro {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIntro 2.5s ease forwards;
+}
+
+@keyframes fadeIntro {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Moldura de carta */
+.moldura {
+  border: 1px solid rgba(59,47,47,0.6);
+  padding: 70px 90px;
+  background: rgba(255, 250, 243, 0.85);
+  max-width: 600px;
+}
+
+/* Texto pequeno inicial */
+.antes {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+  opacity: 0.8;
+}
+
+/* Título principal */
+.moldura h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  margin-bottom: 20px;
+}
+
+/* Subtexto emocional */
+.subtexto {
+  font-size: 0.95rem;
+  font-style: italic;
+  margin-bottom: 35px;
+  opacity: 0.75;
+}
+
+/* Ornamento clássico */
+.ornamento {
+  font-size: 1.4rem;
+  margin: 20px 0 35px;
+  opacity: 0.6;
+}
+
+/* Botão Abrir carta – suave */
+.moldura button {
+  padding: 12px 36px;
+  background: transparent;
+  border: 1px solid #3b2f2f;
+  color: #3b2f2f;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 
+    background 0.4s ease,
+    color 0.4s ease,
+    transform 0.3s ease;
+}
+
+.moldura button:hover {
+  background: #3b2f2f;
+  color: #fffaf3;
+  transform: translateY(-2px);
+}
